@@ -1,0 +1,6 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Catalog API">
+  <test name="Catalog endpoints">
+    <classes><class name="api.tests.CatalogApiTests"/></classes>
+  </test>
+</suite>
