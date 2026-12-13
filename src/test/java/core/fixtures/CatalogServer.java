@@ -19,24 +19,6 @@ public final class CatalogServer implements AutoCloseable {
                 send(exchange, "application/json", """
                         {"id":"river","title":"River of Paper"}
                         """));
-        server.createContext("/catalog", exchange ->
-                send(exchange, "text/html", """
-                        <!doctype html>
-                        <html lang="en">
-                        <head><meta charset="utf-8"><title>Book Catalog</title></head>
-                        <body>
-                          <h1>Book Catalog</h1>
-                          <button type="button" data-testid="browse-books"
-                                  onclick="document.getElementById('book-list').hidden = false">
-                            Browse books
-                          </button>
-                          <ul id="book-list" data-testid="book-list" hidden>
-                            <li>Moonlight Atlas</li>
-                            <li>River of Paper</li>
-                          </ul>
-                        </body>
-                        </html>
-                        """));
         server.start();
     }
 
